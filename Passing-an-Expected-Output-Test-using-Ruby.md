@@ -1,6 +1,6 @@
 # Introduction
 
-This page explains how to set up your submission to pass the [Expected Output Test](https://github.com/rhomeister/alphagrader/wiki/Expected-Output-Test) if you program in Ruby.
+This page explains how to set up your submission to pass the [Expected Output Test](https://github.com/rhomeister/alphagrader/wiki/Expected-Output-Test) if your program is written in Ruby.
 
 ### Step 1: reading from `stdin`
 
