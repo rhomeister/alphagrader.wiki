@@ -2,7 +2,7 @@
 
 An Expected Output Test checks that your program is behaving correctly: it provides some input to your program and checks that the output is correct. 
 
-For example, if the purpose of your program is to add two numbers together, the teacher can setup the following example tests:
+For example, if the purpose of your program is to add two numbers, the teacher can setup the following example tests:
 
 Input | Expected Output
 ------| --------------
