@@ -28,7 +28,7 @@ For Python version 2.x
 
 ```
 #!/bin/sh
-python2.7 program.py
+python2 program.py
 ```
 
 For Python version 3.x
