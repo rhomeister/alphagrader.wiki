@@ -1,4 +1,4 @@
-# Expected Output Test
+# What does this do?
 
 An Expected Output Test checks that your program is behaving correctly: it provides some input to your program and checks that the output is correct. 
 
