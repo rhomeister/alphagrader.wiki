@@ -15,7 +15,7 @@ _Or: How do I make my program pass a test?_
 
 **IMPORTANT**
 
-The instructions below explain how Alphagrader runs your program. This is slightly different for each programming language. At the bottom of the page you can find links to specific instructions for a couple of programming languages.
+The general instructions below explain how Alphagrader runs your program. These are slightly different for each programming language. At the bottom of the page you can find links to specific instructions for a couple of programming languages.
 
 ### Step 1: reading from `stdin`
 
