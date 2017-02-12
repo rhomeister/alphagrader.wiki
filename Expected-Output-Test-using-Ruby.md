@@ -19,7 +19,9 @@ end
 
 Use the `puts` function
 
-`puts 'hello world!'`
+```
+puts 'hello world!'
+```
 
 ### Step 3: Create a `run` script
 
