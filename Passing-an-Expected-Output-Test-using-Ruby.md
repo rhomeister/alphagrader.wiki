@@ -1,4 +1,4 @@
-# Passing an Expected Output Test using Ruby
+# Introduction
 
 This page explains how to set up your submission to pass the [Expected Output Test](https://github.com/rhomeister/alphagrader/wiki/Expected-Output-Test) if you program in Ruby.
 
