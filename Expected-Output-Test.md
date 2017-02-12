@@ -19,7 +19,7 @@ The general instructions below explain how Alphagrader runs your program. These 
 
 ### Step 1: reading from `stdin`
 
-Your program should take 0 parameters and read all input from the keyboard, or `stdin` in more technical terms.  *It should not read any input from a file.*
+Your program should take zero (0) parameters and read all input from the keyboard, also called `stdin`.  **It should not read any input from a file.**
 
 To test your program, you can run it in a terminal using the following command:
 
