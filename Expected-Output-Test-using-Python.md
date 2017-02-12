@@ -20,7 +20,9 @@ for line in fileinput.input():
 
 Use the `print` function. The parentheses are required in Python version 3.x.
 
-`print('hello world')`
+```
+print('hello world')
+```
 
 ### Step 3: Create a `run` script
 
