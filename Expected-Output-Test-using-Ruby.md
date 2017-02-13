@@ -7,11 +7,7 @@ This page explains how to set up your submission to pass the [Expected Output Te
 The following program reads from `stdin` and puts each line in the `lines` array.
 
 ```Ruby
-lines = []
-$stdin.readlines.each do |line|
-  lines << line
-end
-
+lines = $stdin.readlines
 # do something with the lines array
 ```
 
