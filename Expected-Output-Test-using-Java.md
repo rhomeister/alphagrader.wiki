@@ -4,7 +4,7 @@ This page explains how to set up your submission to pass the [Expected Output Te
 
 ### Step 1: reading from `stdin`
 
-The following program reads from `stdin` and puts each line in the `lines` array.
+The following program reads from `stdin` and puts each line in the `lines` array. Note that the `Scanner` class also has lots of useful functions to read individual integers and characters, such as `nextInt()`. See [here](http://docs.oracle.com/javase/7/docs/api/java/util/Scanner.html) for details.
 
 ```Java
 import java.util.Scanner;
