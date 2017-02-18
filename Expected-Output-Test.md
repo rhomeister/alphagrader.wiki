@@ -47,4 +47,5 @@ The contents of this script depend on the programming language you use. Below ar
 - [Java](https://github.com/rhomeister/alphagrader/wiki/Expected-Output-Test-using-Java)
 - [C](https://github.com/rhomeister/alphagrader/wiki/Expected-Output-Test-using-C)
 - [C++](https://github.com/rhomeister/alphagrader/wiki/Expected-Output-Test-using-C%E2%9E%95%E2%9E%95)
+- [Javascript](https://github.com/rhomeister/alphagrader/wiki/Javascript)
 
