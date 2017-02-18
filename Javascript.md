@@ -23,7 +23,7 @@ rl.on('line', function(line){
 
 Use the `console.log()` function
 
-```
+```Javascript
 console.log('hello world!');
 ```
 
