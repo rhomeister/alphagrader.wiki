@@ -35,6 +35,6 @@ std::cout << "Hello World\n";
 
 ```
 #!/bin/sh
-g++ program.cpp -out program
+g++ program.cpp -o program
 ./program
 ```
