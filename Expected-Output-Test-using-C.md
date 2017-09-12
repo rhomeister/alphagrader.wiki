@@ -32,6 +32,6 @@ printf("Hello world\n");
 
 ```
 #!/bin/sh
-gcc program.c -out program
+gcc program.c -o program
 ./program
 ```
