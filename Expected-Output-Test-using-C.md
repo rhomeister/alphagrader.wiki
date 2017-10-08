@@ -35,3 +35,25 @@ printf("Hello world\n");
 gcc program.c -o program
 ./program
 ```
+# Example
+
+This example covers a submission to pass the Demo Calculator Assignment
+
+```C
+#include <stdlib.h> //Standard library
+#include <stdio.h> //Standard input / output
+
+int main() {
+    int a = 0;
+    int b = 0;
+
+    scanf("%i%*c", &a);
+    scanf("%i%*c", &b);
+
+    int result = a + b;
+
+    printf("%i", result);
+
+    return 0;
+}
+```
