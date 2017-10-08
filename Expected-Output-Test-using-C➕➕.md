@@ -38,3 +38,25 @@ std::cout << "Hello World\n";
 g++ program.cpp -o program
 ./program
 ```
+
+# Example
+
+This example covers a submission to pass the Demo Calculator Assignment
+
+```C
+#include <string>
+#include <vector>
+#include <iostream>
+
+int main(int argc, char* argv[]) {
+  int a, b;
+
+  std::cin >> a;
+  std::cin >> b;
+
+  std::cout << a + b;
+
+  return 0;
+}
+
+```
