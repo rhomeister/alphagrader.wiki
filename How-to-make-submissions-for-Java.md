@@ -1,6 +1,6 @@
-When you make a submission for Java there are special requirements need to be follow than in other programming languages are not necessary.
-1. You main class must be called Main (with capital 'M' as the standard requires)
-2. You have to upload a jar file called 'program.jar'
+When you make a submission for Java there are special requirements that need to be follow.
+1. You main class must be called Main (with capital 'M', as the standard requires)
+2. You have to upload a zipped jar file called 'program.jar'
 
 ## How to make a JAR file
 
@@ -12,7 +12,8 @@ Then, you have to create a JAR file with the created class that is called 'progr
 
 jar -cvf program.jar Main.class
 
-Alphagrader will require you to zip the JAR file, to do so on, you can do the following:
+Alphagrader will require you to zip the JAR file, to do so, you can do the following:
 
 zip -r program.zip program.jar
 
+Now, you can upload the file 'program.zip' on the submission page.
